@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hameed Islamic Hub</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Arial',sans-serif;scroll-behavior:smooth;}
+body{background:#0a0a0a;color:white;text-align:center;}
+nav{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;background:rgba(0,0,0,0.8);position:fixed;width:100%;z-index:1000;}
+nav h2{color:#00ff88;}
+nav ul{list-style:none;display:flex;gap:15px;}
+nav a{text-decoration:none;color:white;transition:0.3s;}
+nav a:hover{color:#00ff88;}
+.hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(to right,#000,#001f1f);}
+.hero h1{font-size:45px;color:#00ff88;}
+.hero p{margin-top:10px;font-size:18px;opacity:0.8;}
+button{margin-top:20px;padding:10px 25px;border:none;background:#00ff88;color:black;font-weight:bold;border-radius:25px;cursor:pointer;transition:0.3s;}
+button:hover{background:white;}
+section{padding:80px 20px;}
+.cards{display:flex;justify-content:center;flex-wrap:wrap;gap:15px;margin-top:30px;}
+.card{background:#111;padding:20px;width:220px;border-radius:15px;transition:0.3s;box-shadow:0 0 10px rgba(0,255,136,0.2);}
+.card:hover{transform:translateY(-8px);box-shadow:0 0 20px #00ff88;}
+footer{background:black;padding:15px;font-size:14px;}
+@media(max-width:768px){nav ul{display:none;} .hero h1{font-size:35px;} .cards{flex-direction:column;align-items:center;}}
+</style>
+</head>
+<body>
+
+<nav>
+<h2>Hameed Islamic Hub</h2>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#quran">Quran</a></li>
+<li><a href="#hadith">Hadith</a></li>
+<li><a href="#reminders">Reminders</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="home" class="hero">
+<h1 id="typing"></h1>
+<p>Inspirational & Islamic Content</p>
+<button onclick="showMessage()">Contact Me</button>
+</section>
+
+<section id="quran">
+<h2>Quran Verses</h2>
+<div class="cards">
+<div class="card">
+<h3>Ayah 1</h3>
+<p>"Indeed, Allah is with the patient." (2:153)</p>
+</div>
+<div class="card">
+<h3>Ayah 2</h3>
+<p>"And We have not sent you except as a mercy to the worlds." (21:107)</p>
+</div>
+</div>
+</section>
+
+<section id="hadith">
+<h2>Hadith</h2>
+<div class="cards">
+<div class="card">
+<h3>Hadith 1</h3>
+<p>"The best among you are those who learn the Qur’an and teach it." (Bukhari)</p>
+</div>
+<div class="card">
+<h3>Hadith 2</h3>
+<p>"Actions are judged by intentions." (Bukhari & Muslim)</p>
+</div>
+</div>
+</section>
+
+<section id="reminders">
+<h2>Islamic Reminders</h2>
+<div class="cards">
+<div class="card">
+<h3>Reminder 1</h3>
+<p>Always remember Allah in every step you take.</p>
+</div>
+<div class="card">
+<h3>Reminder 2</h3>
+<p>Be kind, honest, and patient in every action.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<p>Email: your@email.com</p>
+<p>TikTok: @yourusername</p>
+</section>
+
+<footer>
+© 2026 Hameed Islamic Hub | All Rights Reserved
+</footer>
+
+<script>
+// Typing Effect
+const text="Hameed Islamic Hub";
+let i=0;
+function typingEffect(){if(i<text.length){document.getElementById("typing").innerHTML+=text.charAt(i);i++;setTimeout(typingEffect,150);}}
+typingEffect();
+
+// Button click action
+function showMessage(){alert("JazakAllah Khair for visiting 🔥");}
+</script>
+
+</body>
+</html>
